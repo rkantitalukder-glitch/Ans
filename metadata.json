@@ -1,0 +1,6 @@
+{
+  "name": "AutoTask Browser",
+  "description": "Multi-tab WebView browser automation engine with isolated device fingerprints, Chrome-compatible extension manager, TempMail & TOTP 2FA automation, and credential vault.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
